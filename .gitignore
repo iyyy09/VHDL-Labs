@@ -1,0 +1,47 @@
+# Diamond implementation outputs. Keep the Programmer project used by the LDF.
+/impl1/*
+!/impl1/impl1.xcf
+*.bit
+*.jed
+*.svf
+*.mcs
+*.jtag
+.run_manager.ini
+.setting.ini
+promote.xml
+reportview.xml
+*_tcl.html
+*_tcr.dir/
+
+# Questa/ModelSim and local waveform output
+/sim/output/
+work/
+transcript
+modelsim.ini
+*.wlf
+*.vcd
+*.fst
+*.qdb
+*.qpg
+*.qtl
+
+# Licenses, credentials, and temporary files
+license/
+licenses/
+*.lic
+license.dat
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+~$*
+.DS_Store
+Thumbs.db
